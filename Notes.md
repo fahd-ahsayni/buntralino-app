@@ -1,0 +1,1 @@
+bunx @neutralinojs/neu update
